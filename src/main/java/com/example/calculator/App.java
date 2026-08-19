@@ -7,7 +7,7 @@ public class App {
 
         int a = 10;
         int b = 3;
-
+        System.out.println("calculator results:");
         System.out.println(a + " + " + b + " = " + calculator.add(a, b));
         System.out.println(a + " - " + b + " = " + calculator.subtract(a, b));
         System.out.println(a + " * " + b + " = " + calculator.multiply(a, b));
